@@ -43,7 +43,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <ul>
 <li><strong>Profile and settings:</strong> year of birth, sex, height, weight, goal, activity level, nutrition targets, units, reminder and rest timer settings.</li>
 <li><strong>Workouts:</strong> routines, exercises, sets, weights, reps, times and personal records.</li>
-<li><strong>Food and drink:</strong> foods you log, saved meals, your own foods and water.</li>
+<li><strong>Food and drink:</strong> foods you log, saved meals, your own foods, water, and your 20 most recent photo scan estimates (the list of foods, not the photo), so you can log a scan again without using another one.</li>
 <li><strong>Wellbeing:</strong> your daily energy rating.</li>
 <li><strong>Body measurements:</strong> weight and height you log over time.</li>
 <li><strong>Workouts from other apps:</strong> if you use Connected devices, workouts recorded by a watch or another app that Spry reads from Apple Health or Health Connect (time, type, distance, heart rate and calories).</li>
@@ -77,7 +77,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <p>If you choose to log a meal from a photo, Spry shrinks the photo on your phone and sends it, with any note you add (for example "cooked in olive oil"), to Spry's own server. The server asks an AI model to estimate the foods and amounts, sends the estimate back to your phone, and does not keep the photo.</p>
 <ul>
 <li><strong>Who processes it:</strong> our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The photo is read by an AI model from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which handles it under its commercial terms for API customers. We may change AI provider in future; this policy will be updated if we do.</li>
-<li><strong>What isn't sent:</strong> your name, health data, logged food or location. The estimate is saved only on your phone, and only if you log it.</li>
+<li><strong>What isn't sent:</strong> your name, health data, logged food or location. The estimate (the list of foods and amounts) is kept only on your phone, under Recent scans, so you can log it again for free. Spry keeps your 20 most recent and never keeps the photo.</li>
 <li><strong>Scan allowance:</strong> to count your scans, Spry makes a random ID for this install (it isn't linked to you, your device's advertising ID or anything else). Our server stores that ID with the number of scans left and how many you used today. Deleting the app removes the ID from your phone.</li>
 <li><strong>Preventing abuse:</strong> to stop automated misuse, the server stores a scrambled (one-way hashed) form of your network address for one day, mixed with a secret that changes daily, so it can't be turned back into the address. Our server logs record the time, AI model and cost of each scan, never the photo or the estimate.</li>
 </ul>
