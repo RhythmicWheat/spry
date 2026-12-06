@@ -29,13 +29,13 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <circle cx="50" cy="50" r="27" fill="none" stroke="#E3E3DD" stroke-width="11"/>
 <circle cx="50" cy="50" r="27" fill="none" stroke="#1E6B52" stroke-width="11" stroke-linecap="round" stroke-dasharray="122.1 169.6" transform="rotate(-90 50 50)"/></svg><span>Spry</span></a></header>
 <h1>Spry privacy policy</h1>
-<p><em>Last updated: 4 December 2026</em></p>
+<p><em>Last updated: 6 December 2026</em></p>
 <p>Spry is a health and fitness tracker for workouts, food, water, energy, body weight, sleep and steps. It is built to keep your information on your phone. This policy explains what Spry stores, what leaves your phone, and the choices you have.</p>
 <h2>The short version</h2>
 <ul>
 <li><strong>Your data stays on your phone.</strong> Spry has no accounts. Everything you log is stored in a database on your device.</li>
 <li><strong>We don't sell your personal information.</strong> There is no analytics or tracking code in Spry.</li>
-<li><strong>A few things go online, only when you use them:</strong> food searches and barcodes (sent to Open Food Facts), meal photos you choose to scan (read by AI on our server, then deleted), and ads you choose to watch for more photo scans (shown by Google AdMob). Ads appear nowhere else in Spry.</li>
+<li><strong>A few things go online, only when you use them:</strong> food searches and barcodes (sent to Open Food Facts), meal photos you choose to scan and meals you choose to describe in words (read by AI on our server, then deleted), and ads you choose to watch for more AI logs (shown by Google AdMob). Ads appear nowhere else in Spry.</li>
 <li><strong>You're in control.</strong> You can back up your data to a file, restore it, or delete all of it at any time from the You tab.</li>
 </ul>
 <h2>What Spry stores on your phone</h2>
@@ -43,7 +43,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <ul>
 <li><strong>Profile and settings:</strong> year of birth, sex, height, weight, goal, activity level, nutrition targets, units, reminder and rest timer settings.</li>
 <li><strong>Workouts:</strong> routines, exercises, sets, weights, reps, times and personal records.</li>
-<li><strong>Food and drink:</strong> foods you log, saved meals, your own foods, water, and today's photo scan estimates (the list of foods, not the photo), so you can log a scan again that day without using another one. They're deleted when the day ends.</li>
+<li><strong>Food and drink:</strong> foods you log, saved meals, your own foods, water, and today's AI log estimates (the list of foods, never the photo or what you typed), so you can log one again that day without using another. They're deleted when the day ends.</li>
 <li><strong>Wellbeing:</strong> your daily energy rating.</li>
 <li><strong>Body measurements:</strong> weight and height you log over time.</li>
 <li><strong>Workouts from other apps:</strong> if you use Connected devices, workouts recorded by a watch or another app that Spry reads from Apple Health or Health Connect (time, type, distance, heart rate and calories).</li>
@@ -73,16 +73,16 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <h3>Open Food Facts (food search and barcodes)</h3>
 <p>When you search for a branded food or scan a barcode, Spry sends the search words or the barcode number to <a href="https://world.openfoodfacts.org">Open Food Facts</a>, a free, open food database. Spry sends nothing else about you: no name, account, health data or location. Like any website, Open Food Facts receives your device's IP address when it answers the request. Open Food Facts handles that under its own <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>.</p>
 <p>Searching the general foods built into Spry happens on your phone and sends nothing online.</p>
-<h3>Photo food logging (AI scans)</h3>
-<p>If you choose to log a meal from a photo, Spry shrinks the photo on your phone and sends it, with any note you add (for example "cooked in olive oil"), to Spry's own server. The server asks an AI model to estimate the foods and amounts, sends the estimate back to your phone, and does not keep the photo.</p>
+<h3>AI food logging (photos and typed meals)</h3>
+<p>If you choose to log a meal from a photo, Spry shrinks the photo on your phone and sends it, with any note you add (for example "cooked in olive oil"), to Spry's own server. If you choose to describe a meal in words instead (for example "2 eggs and toast"), Spry sends what you typed. The server asks an AI model to estimate the foods and amounts, sends the estimate back to your phone, and does not keep the photo or the text.</p>
 <ul>
-<li><strong>Who processes it:</strong> our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The photo is read by an AI model from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which handles it under its commercial terms for API customers. We may change AI provider in future; this policy will be updated if we do.</li>
-<li><strong>What isn't sent:</strong> your name, health data, logged food or location. The estimate (the list of foods and amounts) is kept only on your phone until the end of the day, under Today's scans, so you can log it again for free that day. Spry never keeps the photo.</li>
-<li><strong>Scan allowance:</strong> to count your scans, Spry makes a random ID for this install (it isn't linked to you, your device's advertising ID or anything else). Our server stores that ID with the number of scans left and how many you used today. Deleting the app removes the ID from your phone.</li>
-<li><strong>Preventing abuse:</strong> to stop automated misuse, the server stores a scrambled (one-way hashed) form of your network address for one day, mixed with a secret that changes daily, so it can't be turned back into the address. Our server logs record the time, AI model and cost of each scan, never the photo or the estimate.</li>
+<li><strong>Who processes it:</strong> our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The photo or text is read by an AI model from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which handles it under its commercial terms for API customers. We may change AI provider in future; this policy will be updated if we do.</li>
+<li><strong>What isn't sent:</strong> your name, health data, logged food or location. The estimate (the list of foods and amounts) is kept only on your phone until the end of the day, under Today's AI logs, so you can log it again for free that day. Spry never keeps the photo or what you typed.</li>
+<li><strong>AI log allowance:</strong> to count your photo scans and text logs, Spry makes a random ID for this install (it isn't linked to you, your device's advertising ID or anything else). Our server stores that ID with the number of scans and text logs left and how many you used today. Deleting the app removes the ID from your phone.</li>
+<li><strong>Preventing abuse:</strong> to stop automated misuse, the server stores a scrambled (one-way hashed) form of your network address for one day, mixed with a secret that changes daily, so it can't be turned back into the address. Our server logs record the time, AI model and cost of each AI log, never the photo, the text or the estimate.</li>
 </ul>
-<h3>Rewarded ads (for more photo scans)</h3>
-<p>When you've used your free scan, you can choose to watch a short ad to get more scans. Ads are shown only when you tap to watch one, and nowhere else in Spry.</p>
+<h3>Rewarded ads (for more AI logs)</h3>
+<p>When you've used your free scan, you can choose to watch a short ad to get more photo scans or text logs. Ads are shown only when you tap to watch one, and nowhere else in Spry.</p>
 <p>These ads come from <a href="https://policies.google.com/technologies/partner-sites">Google AdMob</a>. To show and measure an ad, Google receives information such as your IP address, device type and settings, and how you interacted with the ad. On Android, this can include your device's advertising ID, which you can reset or delete in Android settings. On iPhone, Spry does not ask to track you, so Google does not receive your advertising identifier and ads are not personalised using it. If you're in the European Economic Area, the UK or Switzerland, Google's consent message lets you choose how your data is used for ads.</p>
 <p>When you finish an ad, Google tells our server so it can add your scans. That message includes Spry's random install ID and a reward reference, nothing else about you. Spry never shares your logged health, food, workout or body information with Google or any advertiser.</p>
 <h3>Backup files you create</h3>
@@ -97,7 +97,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <li>Deleting the Spry app from your phone also deletes all of its data.</li>
 <li>Backup files you've saved elsewhere aren't affected. Delete those yourself if you no longer want them.</li>
 </ul>
-<p>We never receive what you log, so there's nothing of that to delete on our side. Our server keeps only your random install ID with its scan count, which isn't linked to you. Deleting the app removes the ID from your phone, and the count left on our server can't be connected to you.</p>
+<p>We never receive what you log, so there's nothing of that to delete on our side. Our server keeps only your random install ID with its count of scans and text logs, which isn't linked to you. Deleting the app removes the ID from your phone, and the count left on our server can't be connected to you.</p>
 <h2>Children</h2>
 <p>Spry isn't designed for children under 13, and we don't knowingly collect personal information from children.</p>
 <h2>Changes to this policy</h2>
