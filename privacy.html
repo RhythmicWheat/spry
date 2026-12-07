@@ -29,13 +29,14 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <circle cx="50" cy="50" r="27" fill="none" stroke="#E3E3DD" stroke-width="11"/>
 <circle cx="50" cy="50" r="27" fill="none" stroke="#1E6B52" stroke-width="11" stroke-linecap="round" stroke-dasharray="122.1 169.6" transform="rotate(-90 50 50)"/></svg><span>Spry</span></a></header>
 <h1>Spry privacy policy</h1>
-<p><em>Last updated: 6 December 2026</em></p>
+<p><em>Last updated: 7 December 2026</em></p>
 <p>Spry is a health and fitness tracker for workouts, food, water, energy, body weight, sleep and steps. It is built to keep your information on your phone. This policy explains what Spry stores, what leaves your phone, and the choices you have.</p>
 <h2>The short version</h2>
 <ul>
 <li><strong>Your data stays on your phone.</strong> Spry has no accounts. Everything you log is stored in a database on your device.</li>
-<li><strong>We don't sell your personal information.</strong> There is no analytics or tracking code in Spry.</li>
-<li><strong>A few things go online, only when you use them:</strong> food searches and barcodes (sent to Open Food Facts), meal photos you choose to scan and meals you choose to describe in words (read by AI on our server, then deleted), and ads you choose to watch for more AI logs (shown by Google AdMob). Ads appear nowhere else in Spry.</li>
+<li><strong>We don't sell your personal information.</strong> Spry doesn't track you or record how you use it.</li>
+<li><strong>A few things go online, only when you use them:</strong> food searches and barcodes (sent to Open Food Facts), meal photos you choose to scan and meals you choose to describe in words (read by Anthropic's AI through our server, after you give permission), and ads you choose to watch for more AI logs (shown by Google AdMob). Ads appear nowhere else in Spry.</li>
+<li><strong>Crash reports are optional.</strong> They're off unless you turn them on, and never include what you log.</li>
 <li><strong>You're in control.</strong> You can back up your data to a file, restore it, or delete all of it at any time from the You tab.</li>
 </ul>
 <h2>What Spry stores on your phone</h2>
@@ -74,17 +75,29 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <p>When you search for a branded food or scan a barcode, Spry sends the search words or the barcode number to <a href="https://world.openfoodfacts.org">Open Food Facts</a>, a free, open food database. Spry sends nothing else about you: no name, account, health data or location. Like any website, Open Food Facts receives your device's IP address when it answers the request. Open Food Facts handles that under its own <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>.</p>
 <p>Searching the general foods built into Spry happens on your phone and sends nothing online.</p>
 <h3>AI food logging (photos and typed meals)</h3>
+<p>Spry asks for your permission before you first use AI food logging, and sends nothing to AI until you allow it. You can switch it off at any time in You → Privacy. Please only include food in your photos, not people or anything private.</p>
 <p>If you choose to log a meal from a photo, Spry shrinks the photo on your phone and sends it, with any note you add (for example "cooked in olive oil"), to Spry's own server. If you choose to describe a meal in words instead (for example "2 eggs and toast"), Spry sends what you typed. The server asks an AI model to estimate the foods and amounts, sends the estimate back to your phone, and does not keep the photo or the text.</p>
 <ul>
-<li><strong>Who processes it:</strong> our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The photo or text is read by an AI model from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which handles it under its commercial terms for API customers. We may change AI provider in future; this policy will be updated if we do.</li>
+<li><strong>Who processes it:</strong> our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The photo or text is read by an AI model from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which handles it under its commercial terms for API customers and may keep it for a limited time under those terms. We may change AI provider in future; this policy will be updated if we do.</li>
 <li><strong>What isn't sent:</strong> your name, health data, logged food or location. The estimate (the list of foods and amounts) is kept only on your phone until the end of the day, under Today's AI logs, so you can log it again for free that day. Spry never keeps the photo or what you typed.</li>
-<li><strong>AI log allowance:</strong> to count your photo scans and text logs, Spry makes a random ID for this install (it isn't linked to you, your device's advertising ID or anything else). Our server stores that ID with the number of scans and text logs left and how many you used today. Deleting the app removes the ID from your phone.</li>
+<li><strong>AI log allowance:</strong> to count your photo scans and text logs, Spry makes a random ID for this install (it isn't linked to you, your device's advertising ID or anything else). Our server stores that ID with the number of scans and text logs left and how many you used today. The You tab shows the first 8 characters as your App ID. We only see it's yours if you choose to send it to us, for example when asking for help. Deleting the app removes the ID from your phone.</li>
 <li><strong>Preventing abuse:</strong> to stop automated misuse, the server stores a scrambled (one-way hashed) form of your network address for one day, mixed with a secret that changes daily, so it can't be turned back into the address. Our server logs record the time, AI model and cost of each AI log, never the photo, the text or the estimate.</li>
 </ul>
 <h3>Rewarded ads (for more AI logs)</h3>
 <p>When you've used your free scan, you can choose to watch a short ad to get more photo scans or text logs. Ads are shown only when you tap to watch one, and nowhere else in Spry.</p>
 <p>These ads come from <a href="https://policies.google.com/technologies/partner-sites">Google AdMob</a>. To show and measure an ad, Google receives information such as your IP address, device type and settings, and how you interacted with the ad. On Android, this can include your device's advertising ID, which you can reset or delete in Android settings. On iPhone, Spry does not ask to track you, so Google does not receive your advertising identifier and ads are not personalised using it. If you're in the European Economic Area, the UK or Switzerland, Google's consent message lets you choose how your data is used for ads.</p>
 <p>When you finish an ad, Google tells our server so it can add your scans. That message includes Spry's random install ID and a reward reference, nothing else about you. Spry never shares your logged health, food, workout or body information with Google or any advertiser.</p>
+<h3>Crash reports (only if you turn them on)</h3>
+<p>During setup, Spry asks whether you'd like to share crash reports. They're off unless you say yes, and you can change this at any time in You → Privacy.</p>
+<p>If they're on and Spry crashes or has an error, a report is sent to <a href="https://expo.dev/privacy">Expo</a>, the service that collects and stores reports for us. A report includes:</p>
+<ul>
+<li>the technical error and where in the app it happened</li>
+<li>your phone model, operating system version and language</li>
+<li>the app version, and the time</li>
+<li>a random ID for this install, and one for that time you opened the app (not linked to your name or to your App ID)</li>
+<li>your IP address, which Expo receives with the report and uses to work out your country</li>
+</ul>
+<p>Reports are used only to find and fix problems. They aren't designed to contain your name, food, workouts, body details or health data, and they're never used for advertising. Expo deletes them after about 90 days. Turning crash reports off stops new ones and deletes any waiting on your phone.</p>
 <h3>Backup files you create</h3>
 <p>If you use <strong>Back up to a file</strong>, Spry creates a file containing your data and opens the share sheet. Where that file goes is your choice (for example, Files, iCloud Drive, Google Drive or an email to yourself). Once you save it somewhere, that service's own privacy policy applies to the file.</p>
 <h2>Camera and photos</h2>
@@ -97,13 +110,13 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <li>Deleting the Spry app from your phone also deletes all of its data.</li>
 <li>Backup files you've saved elsewhere aren't affected. Delete those yourself if you no longer want them.</li>
 </ul>
-<p>We never receive what you log, so there's nothing of that to delete on our side. Our server keeps only your random install ID with its count of scans and text logs, which isn't linked to you. Deleting the app removes the ID from your phone, and the count left on our server can't be connected to you.</p>
+<p>Apart from meals you choose to send for AI food logging, which our server doesn't keep, we never receive what you log, so there's nothing of that to delete on our side. Our server keeps only your random install ID with its count of scans and text logs, which isn't linked to you. Deleting the app removes the ID from your phone, and the count left on our server can't be connected to you.</p>
 <h2>Children</h2>
 <p>Spry isn't designed for children under 13, and we don't knowingly collect personal information from children.</p>
 <h2>Changes to this policy</h2>
 <p>If Spry starts handling information differently, we'll update this policy and change the date at the top before the new version is released. Significant changes will also be noted in the app's release notes.</p>
 <h2>Contact</h2>
 <p>Questions about privacy in Spry: <strong>spry.app.help@gmail.com</strong></p>
-<footer>Spry · <a href="privacy.html">Privacy policy</a></footer>
+<footer><a href="./">Spry</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
 </main></body>
 </html>
