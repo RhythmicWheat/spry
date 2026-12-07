@@ -34,9 +34,9 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <h2>The short version</h2>
 <ul>
 <li><strong>Your data stays on your phone.</strong> Spry has no accounts. Everything you log is stored in a database on your device.</li>
-<li><strong>We don't sell your personal information.</strong> Spry doesn't track you or record how you use it.</li>
+<li><strong>We don't sell your personal information.</strong> Spry doesn't track you across apps or websites.</li>
 <li><strong>A few things go online, only when you use them:</strong> food searches and barcodes (sent to Open Food Facts), meal photos you choose to scan and meals you choose to describe in words (read by Anthropic's AI through our server, after you give permission), and ads you choose to watch for more AI logs (shown by Google AdMob). Ads appear nowhere else in Spry.</li>
-<li><strong>Crash reports are optional.</strong> They're off unless you turn them on, and never include what you log.</li>
+<li><strong>Crash reports and usage counts are optional.</strong> Both are off unless you turn them on, and neither includes what you log.</li>
 <li><strong>You're in control.</strong> You can back up your data to a file, restore it, or delete all of it at any time from the You tab.</li>
 </ul>
 <h2>What Spry stores on your phone</h2>
@@ -81,7 +81,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <li><strong>Who processes it:</strong> our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The photo or text is read by an AI model from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which handles it under its commercial terms for API customers and may keep it for a limited time under those terms. We may change AI provider in future; this policy will be updated if we do.</li>
 <li><strong>What isn't sent:</strong> your name, health data, logged food or location. The estimate (the list of foods and amounts) is kept only on your phone until the end of the day, under Today's AI logs, so you can log it again for free that day. Spry never keeps the photo or what you typed.</li>
 <li><strong>AI log allowance:</strong> to count your photo scans and text logs, Spry makes a random ID for this install (it isn't linked to you, your device's advertising ID or anything else). Our server stores that ID with the number of scans and text logs left and how many you used today. The You tab shows the first 8 characters as your App ID. We only see it's yours if you choose to send it to us, for example when asking for help. Deleting the app removes the ID from your phone.</li>
-<li><strong>Preventing abuse:</strong> to stop automated misuse, the server stores a scrambled (one-way hashed) form of your network address for one day, mixed with a secret that changes daily, so it can't be turned back into the address. Our server logs record the time, AI model and cost of each AI log, never the photo, the text or the estimate.</li>
+<li><strong>Preventing abuse:</strong> to stop automated misuse, the server stores a scrambled (one-way hashed) form of your network address for one day, mixed with a secret and the date, so it can't be turned back into the address. Our server logs record the time, AI model and cost of each AI log, never the photo, the text or the estimate.</li>
 </ul>
 <h3>Rewarded ads (for more AI logs)</h3>
 <p>When you've used your free scan, you can choose to watch a short ad to get more photo scans or text logs. Ads are shown only when you tap to watch one, and nowhere else in Spry.</p>
@@ -98,6 +98,10 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <li>your IP address, which Expo receives with the report and uses to work out your country</li>
 </ul>
 <p>Reports are used only to find and fix problems. They aren't designed to contain your name, food, workouts, body details or health data, and they're never used for advertising. Expo deletes them after about 90 days. Turning crash reports off stops new ones and deletes any waiting on your phone.</p>
+<h3>Usage counts (only if you turn them on)</h3>
+<p>During setup, Spry also asks whether you'd like to share usage counts. They're off unless you say yes, and you can change this at any time in You → Privacy.</p>
+<p>If they're on, Spry tells our own server when one of these happens: you agreed to share, you finished setup, you logged your first workout or first food, you opened Spry that day, or you came back 1, 7 or 30 days after starting. The server adds one to that day's total and keeps only the totals. No ID is sent, so we can't tell who the counts came from or connect them to each other, and they never include anything you log or type.</p>
+<p>To stop automated misuse, the server also keeps a scrambled form of your network address for about a day, as described under AI food logging. Usage counts aren't shared with anyone and aren't used for advertising.</p>
 <h3>Backup files you create</h3>
 <p>If you use <strong>Back up to a file</strong>, Spry creates a file containing your data and opens the share sheet. Where that file goes is your choice (for example, Files, iCloud Drive, Google Drive or an email to yourself). Once you save it somewhere, that service's own privacy policy applies to the file.</p>
 <h2>Camera and photos</h2>
